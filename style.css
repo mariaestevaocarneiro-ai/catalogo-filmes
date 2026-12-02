@@ -1,27 +1,30 @@
 
-/* Configuração geral */
+/* Reset */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* Página */
 body {
     background-color: #141414;
     color: white;
     font-family: Arial, sans-serif;
 }
 
-/* Cabeçalho */
+/* Cabeçalho no topo */
 .cabeçalho {
+    width: 100%;
     background-color: #000;
     text-align: center;
     padding: 25px;
+    border-bottom: 3px solid #e50914;
 }
 
 .cabeçalho-titulo {
     color: #e50914;
-    font-size: 35px;
+    font-size: 40px;
     margin-bottom: 15px;
 }
 
@@ -30,21 +33,23 @@ body {
     height: auto;
 }
 
-/* Área dos filmes */
+/* Área dos três filmes */
 .Filmes {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: row;
     justify-content: center;
-    gap: 25px;
-    padding: 30px;
+    align-items: flex-start;
+    gap: 30px;
+    padding: 40px 20px;
 }
 
-/* Cartões dos filmes */
+/* Cartão de cada filme */
 .Filme-1,
 .Filme-2,
 .Filme-3 {
+    width: 30%;
+    max-width: 350px;
     background-color: #252525;
-    width: 280px;
     padding: 20px;
     border-radius: 10px;
     text-align: center;
@@ -55,11 +60,11 @@ body {
 .Filmes h3,
 .Filmes h4 {
     color: #e50914;
-    font-size: 22px;
+    font-size: 23px;
     margin-bottom: 15px;
 }
 
-/* Imagens dos filmes */
+/* Imagens */
 .Filmes img {
     width: 100%;
     height: 350px;
@@ -68,49 +73,46 @@ body {
     margin-bottom: 15px;
 }
 
-/* Sinopses */
+/* Sinopses abaixo das imagens */
 .sinopse {
     color: #ddd;
-    font-size: 14px;
-    line-height: 1.5;
+    font-size: 15px;
+    line-height: 1.6;
     text-align: justify;
 }
 
 /* Rodapé */
 footer {
+    width: 100%;
     background-color: #000;
     text-align: center;
     padding: 25px;
-    margin-top: 20px;
+    border-top: 3px solid #e50914;
 }
 
 footer p {
     margin-bottom: 20px;
-    font-size: 16px;
 }
 
 /* Logos das plataformas */
 footer img {
-    width: 70px;
-    height: 50px;
+    width: 80px;
+    height: 60px;
     object-fit: contain;
     margin: 10px;
 }
 
-/* Ajuste para celular */
-@media (max-width: 600px) {
+/* Responsividade */
+@media (max-width: 768px) {
     .Filmes {
-        padding: 15px;
+        flex-direction: column;
+        align-items: center;
     }
 
     .Filme-1,
     .Filme-2,
     .Filme-3 {
-        width: 100%;
-        max-width: 320px;
-    }
-
-    .cabeçalho-titulo {
-        font-size: 28px;
+        width: 90%;
+        max-width: 400px;
     }
 }
